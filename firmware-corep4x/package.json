@@ -1,0 +1,22 @@
+{
+  "name": "magpie-companion-pocketjs",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Native PocketJS firmware for M5Stack CoreP4X Tuantuan dashboard",
+  "scripts": {
+    "gen-defaults": "bun scripts/gen-defaults.ts",
+    "pocket": "pocket",
+    "check": "pocket check",
+    "build": "bun scripts/gen-defaults.ts && pocket build"
+  },
+  "dependencies": {
+    "@pocketjs/framework": "^0.18.0",
+    "@pocketjs/targets": "^0.2.0",
+    "solid-js": "1.9.14"
+  },
+  "devDependencies": {
+    "@pocketjs/cli": "^0.18.0",
+    "typescript": "5.9.3"
+  }
+}

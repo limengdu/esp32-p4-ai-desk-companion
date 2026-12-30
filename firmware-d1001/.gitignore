@@ -1,0 +1,8 @@
+node_modules/
+.pocket-build/
+dist/
+.env
+native/d1001_bridge/src/generated_defaults.h
+native/tuantuan_bridge/src/generated_defaults.h
+.trash/
+.DS_Store

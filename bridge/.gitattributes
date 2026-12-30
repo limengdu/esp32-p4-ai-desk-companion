@@ -1,0 +1,4 @@
+device/panel.bin binary
+web/lights.bin binary
+device/work.bin binary
+web/sounds/*.wav binary

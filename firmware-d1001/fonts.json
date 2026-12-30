@@ -1,0 +1,4 @@
+{
+  "fallback": ["fonts/noto-cjk-sc.otf"],
+  "characterFiles": ["fonts/cjk-chars.txt"]
+}

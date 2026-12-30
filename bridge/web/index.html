@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5f5ee">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="panel.css">
+  <link rel="stylesheet" href="work.css">
+  <title>Magpie Companion</title>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brandmark" aria-hidden="true"><i></i></span><span>Magpie <b>Companion</b></span></div>
+    <div class="connection" id="connection" role="status"><i></i><span></span></div>
+  </header>
+  <main class="workbench">
+    <section class="stage" aria-label="CoreP4X">
+      <div class="stage-meta"><span><i class="frameicon"></i><span data-text="preview"></span></span><span>480 × 480</span></div>
+      <div class="model">
+        <div class="head" id="head">
+          <div class="frame">
+            <div class="screen" id="screen" role="region" tabindex="-1">
+              <div class="panel" id="panel">
+                <div id="lcd-head"></div>
+                <div class="lcd-content" id="lcd-content"></div>
+              </div>
+              <div class="expression" id="expression" hidden>
+                <div class="pet-shell large-pet" aria-hidden="true">
+                  <i class="pet-antenna"></i><i class="pet-ears"></i><div class="pet-body"><i class="pet-grille"></i></div>
+                  <div class="pet-head"><div class="pet-visor big-face"><div class="big-eyes"><i></i><i></i></div><i class="cheek cheek-l"></i><i class="cheek cheek-r"></i><i class="smile"></i></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="bezel-bottom" aria-hidden="true"><span class="maker">M5</span><i class="power-lamp"></i><span class="hardware">CoreP4X</span></div>
+        </div>
+        <button class="torso" id="torso"><span class="collar"></span><span class="body-casing"><span class="body-panel"><i class="screw"></i><i class="grille"></i><i class="screw"></i></span></span><span class="feet"></span></button>
+      </div>
+      <span class="stage-caption">StackChan <i>×</i> CoreP4X</span>
+    </section>
+    <aside class="controls">
+      <div class="intro"><h1 data-text="name"></h1><p data-text="intro"></p></div>
+      <div class="settings">
+        <div class="section-label" data-text="source"></div>
+        <div class="modes" role="group" id="modes"><button id="live-mode" aria-pressed="true" data-text="myMagpie"></button><button id="demo-mode" aria-pressed="false" data-text="demoData"></button></div>
+        <dl class="facts"><div><dt data-text="accounts"></dt><dd id="count">—</dd></div><div><dt data-text="lastSync"></dt><dd id="sync-time">—</dd></div></dl>
+      </div>
+      <div class="actions">
+        <button id="pet" class="pet"><span class="hand-icon" aria-hidden="true">☞</span><span data-text="pet"></span></button>
+        <button id="refresh" class="refresh"><span aria-hidden="true">↻</span><span data-text="refresh"></span></button>
+      </div>
+      <p id="feedback" role="status"></p>
+    </aside>
+  </main>
+  <script src="icons.js" defer></script>
+  <script src="lights.js" defer></script>
+  <script src="work.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
